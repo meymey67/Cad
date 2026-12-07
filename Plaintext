@@ -1,0 +1,16 @@
+cadence-music-companion/
+├── public/
+│   └── icons/                  # Add 192x192 and 512x512 PNG app icons for PWA
+├── src/
+│   ├── services/
+│   │   └── googleSync.ts       # Live Google Tasks + Google Calendar OAuth sync
+│   ├── App.jsx                 # Paste the latest CadenceApp.jsx from the canvas here
+│   ├── index.css               # Tailwind directives
+│   └── main.jsx
+├── .env.example                # Safe template for other developers
+├── .gitignore                  # Excludes .env, node_modules, and dist
+├── CONTRIBUTING.md
+├── index.html                  # Loads Google Identity Services (GIS)
+├── package.json
+├── README.md
+└── vite.config.ts              # Vite + PWA manifest configuration
